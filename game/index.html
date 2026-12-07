@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Tidebreak Cup — an original 5-a-side soccer game. Pass ahead of the runner, time the through-ball, sprint on stamina, beat the Ember Foxes before the 2:00 clock runs out.">
+<title>Tidebreak Cup — 5-a-side soccer at golden hour</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #14101c;
+    min-height: 100%;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px;
+    box-sizing: border-box;
+  }
+  canvas {
+    width: min(1280px, 96vw);
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+    background: #0f2a1e;
+  }
+  p {
+    color: rgba(248, 249, 250, 0.6);
+    font-size: 13px;
+    margin: 0;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="480"></canvas>
+<p>TIDEBREAK CUP — 5 v 5 · 2-minute matches · WASD move · X pass · SPACE shoot · SHIFT sprint · P pause</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
